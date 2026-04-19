@@ -42,7 +42,10 @@ Wiki pages should read like full encyclopedia articles — emulate the style, de
 - Wiki pages expand lore into substantial, well-structured entries (typically 1,500–5,000+ words)
 - Each article should include multiple sections with rich prose, not just bullet points
 - Include subsections like "Background", "History", "Causes", "Course of the War", "Weapons and Tactics", "Casualties", "Aftermath", "See Also", "References"
+- "Wishful thinking" linking: of course run a quick directory list to see all pages first, but if none exist still add links in the way Wikipedia would add them, even if it doesn't exist yet. You can make them later on.
 - Tags enable cross-referencing and discovery
+
+By default, when sprawling, create a set of subagents if possible and give them those instructions above. This allows parallelization of work.
 
 ### Building
 
