@@ -4,6 +4,6 @@ export interface WikiConfig {
 }
 
 export const config: WikiConfig = {
-  name: "Sprawl Wiki",
-  description: "A framework for crafting fictional universes"
+  name: "Alternet Wiki",
+  description: "What if the internet evolved slightly differently?"
 }

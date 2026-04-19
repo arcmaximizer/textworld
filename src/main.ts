@@ -135,13 +135,16 @@ async function listPages(assets: Fetcher): Promise<Page[]> {
       new Request("https://assets.local/_pages.json"),
     );
     if (res.ok) {
-      const data = await res.json() as { pages: string[] };
-      const pages: Page[] = [];
-      for (const slug of data.pages) {
-        const page = await getPage(assets, slug);
-        if (page) pages.push(page);
-      }
-      return pages.sort((a, b) => a.title.localeCompare(b.title));
+      const data = await res.json() as { pages: { slug: string; title: string; tags: string[]; excerpt: string }[] };
+      return data.pages
+        .map(p => ({
+          slug: p.slug,
+          title: p.title,
+          tags: p.tags,
+          html: "",
+          excerpt: p.excerpt,
+        }))
+        .sort((a, b) => a.title.localeCompare(b.title));
     }
   } catch (e) {
     console.error("Error loading pages:", e);
